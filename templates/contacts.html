@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты — ANBRQND</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+
+
+<header>
+    <div class="logo">ANBRQND</div>
+    <nav>
+        <a href="{{ url_for('index') }}">Главная</a>
+        <a href="{{ url_for('catalog') }}">Каталог</a>
+        <a href="{{ url_for('contacts') }}">Контакты</a>
+    </nav>
+</header>
+<a href="https://wa.me/77472028838" target="_blank" class="whatsapp-btn">
+    💬 Написать в WhatsApp
+</a>
+
+<section class="contact">
+    <h1>Контакты</h1>
+    <p>Телефон: {{ phone }}</p>
+    <p>Email: {{ email }}</p>
+    <p>Адрес: {{ address }}</p>
+</section>
+
+</body>
+</html>
+
+</a>
+

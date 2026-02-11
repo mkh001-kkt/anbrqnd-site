@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ANBRQND</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="logo">ANBRQND</div>
+    <nav>
+        <a href="{{ url_for('index') }}">Главная</a>
+        <a href="{{ url_for('catalog') }}">Каталог</a>
+        <a href="{{ url_for('contacts') }}">Контакты</a>
+    </nav>
+</header>
+
+<section>
+    <section class="hero">
+    <div class="hero-overlay">
+        <h1 class="hero-title">ANBRQND</h1>
+        <p class="hero-subtitle">
+            Премиальная брендовая одежда<br>
+            Минимализм · Стиль · Качество
+        </p>
+        <a href="/catalog" class="hero-btn">Перейти в каталог</a>
+    </div>
+</section>
+
+
+    <p></p>
+</section>
+
+</body>
+</html>

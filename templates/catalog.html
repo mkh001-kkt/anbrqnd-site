@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог — ANBRQND</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="logo">ANBRQND</div>
+    <nav>
+        <a href="{{ url_for('index') }}">Главная</a>
+        <a href="{{ url_for('catalog') }}">Каталог</a>
+        <a href="{{ url_for('contacts') }}">Контакты</a>
+    </nav>
+</header>
+
+<section class="products">
+    <h1>Каталог товаров</h1>
+    <form method="get" action="/catalog" class="search-form">
+    <input type="text" name="q" placeholder="Поиск кроссовок..." value="{{ request.args.get('q', '') }}">
+    <button type="submit">Поиск</button>
+</form>
+
+    <div class="product-list">
+        {% for product in products %}
+        <div class="card">
+            <img src="{{ url_for('static', filename=product.image) }}" alt="{{ product.name }}" width="150">
+            <h3>{{ product.name }}</h3>
+            <p>Цена: {{ product.price }}₸</p>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+</body>
+</html>

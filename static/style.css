@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff;
+    color: #000;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #000; /* чёрная полоса сверху */
+}
+
+header .logo {
+    font-size: 2em;
+    font-weight: 700;
+    color: #fff;
+}
+
+header nav a {
+    margin-left: 40px;
+    font-weight: 600;
+    font-size: 1.5em; /* крупное меню */
+    color: #fff;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    color: #00f0ff; /* при наведении меняется цвет */
+}
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+.product-list {
+    display: flex;           /* горизонтальный ряд */
+    flex-wrap: wrap;         /* перенос на новую строку */
+    justify-content: center; /* центрируем карточки */
+    gap: 20px;               /* расстояние между карточками */
+    padding: 50px 20px;
+}
+
+.card {
+    flex: 0 0 200px;         /* ширина каждой карточки */
+    padding: 20px;
+    border: 1px solid #000;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #fff;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+    .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.whatsapp-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe5d;
+}
+.search-form {
+    margin: 20px 0;
+}
+
+.search-form input {
+    padding: 8px;
+    width: 220px;
+}
+
+.search-form button {
+    padding: 8px 12px;
+}
+.hero {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.hero-title {
+    font-size: 64px;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.hero-btn {
+    padding: 15px 40px;
+    border: 2px solid #000;
+    color: #000;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+.hero {
+    height: 80vh;
+    background: url("/static/images/hero.jpg") center / cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 64px;
+    color: #fff;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.hero-btn {
+    padding: 15px 40px;
+    border: 2px solid #fff;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+}
+
